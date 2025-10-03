@@ -1,0 +1,14 @@
+﻿<Application
+    x:Class="SmartesNotes.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="clr-namespace:SmartesNotes"
+    StartupUri="Views/MainWindow.xaml">
+    <!--  Déclaration de la couleur bleu clair globale  -->
+    <Application.Resources>
+        <!--  Déclaration de la couleur bleu clair globale  -->
+        <Color x:Key="BlueLightColor">White</Color>
+        <!--  Optionnel : un SolidColorBrush pour l’utiliser facilement dans Background  -->
+        <SolidColorBrush x:Key="BackgroundColorManageViewBrush" Color="{StaticResource BlueLightColor}" />
+    </Application.Resources>
+</Application>

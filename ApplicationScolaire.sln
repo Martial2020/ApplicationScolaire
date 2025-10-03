@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Infrastructures", "Infrastructures\Infrastructures.csproj", "{44E6CDCA-84CC-48C0-A431-00EB81BC5094}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartesNotes", "SmartesNotes\SmartesNotes.csproj", "{B2B618CD-0018-42F9-A6E7-FE9177102DA3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{44E6CDCA-84CC-48C0-A431-00EB81BC5094}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{44E6CDCA-84CC-48C0-A431-00EB81BC5094}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{44E6CDCA-84CC-48C0-A431-00EB81BC5094}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{44E6CDCA-84CC-48C0-A431-00EB81BC5094}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B2B618CD-0018-42F9-A6E7-FE9177102DA3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2B618CD-0018-42F9-A6E7-FE9177102DA3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2B618CD-0018-42F9-A6E7-FE9177102DA3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2B618CD-0018-42F9-A6E7-FE9177102DA3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1345F35D-2E03-4F33-87FF-9B324C33C26B}
+	EndGlobalSection
+EndGlobal

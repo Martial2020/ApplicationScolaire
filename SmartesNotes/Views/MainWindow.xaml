@@ -1,0 +1,66 @@
+﻿<Window
+    x:Class="SmartesNotes.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:SmartesNotes"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:vm="clr-namespace:SmartesNotes.ViewModels"
+    Title="SmartesNotes"
+    Width="800"
+    Height="450"
+    WindowStartupLocation="CenterScreen"
+    WindowState="Maximized"
+    mc:Ignorable="d">
+    <Window.DataContext>
+        <vm:MainViewModel />
+    </Window.DataContext>
+
+    <Grid>
+        <!--  Définition des lignes  -->
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <!--  Menu en haut  -->
+            <RowDefinition Height="*" />
+            <!--  Contenu principal  -->
+            <RowDefinition Height="Auto" />
+            <!--  Label en bas  -->
+        </Grid.RowDefinitions>
+
+        <!--  Menu  -->
+        <Menu Grid.Row="0" Background="#E0E0E0">
+            <MenuItem Command="{Binding OpenAccueilCommand}" Header="Accueil     |" />
+            <MenuItem Header="Gestion des élèves     |" />
+            <MenuItem Header="Gestion des notes     |" />
+            <MenuItem Header="Statistiques     |" />
+            <MenuItem Header="Administrations">
+                <MenuItem Command="{Binding OpenAnneeScolaireCommand}" Header="Années scolaire" />
+                <MenuItem Command="{Binding OpenClasseCommand}" Header="Classes" />
+                <MenuItem Command="{Binding OpenMatiereCommand}" Header="Matières" />
+                <MenuItem Command="{Binding OpenUtilisateurCommand}" Header="Utilisateurs" />
+                <MenuItem Command="{Binding OpenUtilisateurCommand}" Header="Paramètres" />
+            </MenuItem>
+        </Menu>
+
+        <!--  Contenu principal  -->
+        <ContentControl
+            Grid.Row="1"
+            HorizontalContentAlignment="Stretch"
+            VerticalContentAlignment="Stretch"
+            Content="{Binding CurrentView}" />
+
+        <Border
+            Grid.Row="2"
+            Padding="5"
+            Background="LightGray">
+            <TextBlock
+                HorizontalAlignment="Left"
+                VerticalAlignment="Center"
+                FontSize="14"
+                Foreground="Black"
+                Text="👤 Utilisateur MBL connecté depuis 11:20" />
+        </Border>
+    </Grid>
+
+
+</Window>
